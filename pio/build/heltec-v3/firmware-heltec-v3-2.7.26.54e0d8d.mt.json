@@ -1,0 +1,97 @@
+{
+  "version": "2.7.26.54e0d8d",
+  "build_epoch": 1796335200,
+  "platformioTarget": "heltec-v3",
+  "mcu": "esp32s3",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-heltec-v3-2.7.26.54e0d8d.elf",
+      "md5": "ca24e2551d0e9fdb8e0688496158915c",
+      "bytes": 22324252
+    },
+    {
+      "name": "firmware-heltec-v3-2.7.26.54e0d8d.bin",
+      "md5": "fd5cf66b0036b34a7b36859361173dde",
+      "bytes": 2114016,
+      "part_name": "app0"
+    },
+    {
+      "name": "firmware-heltec-v3-2.7.26.54e0d8d.factory.bin",
+      "md5": "c3c074dcf0e3ccb65e7c8a684fcb2d39",
+      "bytes": 2179552
+    },
+    {
+      "name": "littlefs-heltec-v3-2.7.26.54e0d8d.bin",
+      "md5": "88764fb0f61e4f8a159481e53a622c21",
+      "bytes": 1572864,
+      "part_name": "spiffs"
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "part": [
+    {
+      "name": "nvs",
+      "type": "data",
+      "subtype": "nvs",
+      "offset": "0x9000",
+      "size": "0x5000",
+      "flags": ""
+    },
+    {
+      "name": "otadata",
+      "type": "data",
+      "subtype": "ota",
+      "offset": "0xe000",
+      "size": "0x2000",
+      "flags": ""
+    },
+    {
+      "name": "app0",
+      "type": "app",
+      "subtype": "ota_0",
+      "offset": "0x10000",
+      "size": "0x330000",
+      "flags": ""
+    },
+    {
+      "name": "app1",
+      "type": "app",
+      "subtype": "ota_1",
+      "offset": "0x340000",
+      "size": "0x330000",
+      "flags": ""
+    },
+    {
+      "name": "spiffs",
+      "type": "data",
+      "subtype": "spiffs",
+      "offset": "0x670000",
+      "size": "0x180000",
+      "flags": ""
+    },
+    {
+      "name": "coredump",
+      "type": "data",
+      "subtype": "coredump",
+      "offset": "0x7F0000",
+      "size": "0x10000",
+      "flags": ""
+    }
+  ],
+  "hwModel": 43,
+  "hwModelSlug": "HELTEC_V3",
+  "architecture": "esp32-s3",
+  "activelySupported": true,
+  "displayName": "Heltec V3",
+  "supportLevel": 1,
+  "images": [
+    "heltec-v3.svg",
+    "heltec-v3-case.svg"
+  ],
+  "tags": [
+    "Heltec"
+  ],
+  "partitionScheme": "8MB"
+}
