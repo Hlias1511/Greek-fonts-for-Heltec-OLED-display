@@ -1,0 +1,97 @@
+{
+  "version": "2.7.26.54e0d8d",
+  "build_epoch": 1796335200,
+  "platformioTarget": "heltec-v4",
+  "mcu": "esp32s3",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-heltec-v4-2.7.26.54e0d8d.elf",
+      "md5": "9975f7ac789c7e89f8aa0ebd9b4a8b1a",
+      "bytes": 22386412
+    },
+    {
+      "name": "firmware-heltec-v4-2.7.26.54e0d8d.bin",
+      "md5": "1e0b65169ffdafd6fe84a2acf170aeec",
+      "bytes": 2105408,
+      "part_name": "app0"
+    },
+    {
+      "name": "firmware-heltec-v4-2.7.26.54e0d8d.factory.bin",
+      "md5": "acc46fd05dab47d874b7a83f2c96d7f0",
+      "bytes": 2170944
+    },
+    {
+      "name": "littlefs-heltec-v4-2.7.26.54e0d8d.bin",
+      "md5": "bb5b88ba71158e72b096053cfb3dda3e",
+      "bytes": 3538944,
+      "part_name": "spiffs"
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "part": [
+    {
+      "name": "nvs",
+      "type": "data",
+      "subtype": "nvs",
+      "offset": "0x9000",
+      "size": "0x5000",
+      "flags": ""
+    },
+    {
+      "name": "otadata",
+      "type": "data",
+      "subtype": "ota",
+      "offset": "0xe000",
+      "size": "0x2000",
+      "flags": ""
+    },
+    {
+      "name": "app0",
+      "type": "app",
+      "subtype": "ota_0",
+      "offset": "0x10000",
+      "size": "0x640000",
+      "flags": ""
+    },
+    {
+      "name": "app1",
+      "type": "app",
+      "subtype": "ota_1",
+      "offset": "0x650000",
+      "size": "0x640000",
+      "flags": ""
+    },
+    {
+      "name": "spiffs",
+      "type": "data",
+      "subtype": "spiffs",
+      "offset": "0xc90000",
+      "size": "0x360000",
+      "flags": ""
+    },
+    {
+      "name": "coredump",
+      "type": "data",
+      "subtype": "coredump",
+      "offset": "0xFF0000",
+      "size": "0x10000",
+      "flags": ""
+    }
+  ],
+  "hwModel": 110,
+  "hwModelSlug": "HELTEC_V4",
+  "architecture": "esp32-s3",
+  "activelySupported": true,
+  "displayName": "Heltec V4",
+  "supportLevel": 1,
+  "images": [
+    "heltec_v4.svg"
+  ],
+  "tags": [
+    "Heltec"
+  ],
+  "requiresDfu": true,
+  "partitionScheme": "16MB"
+}
